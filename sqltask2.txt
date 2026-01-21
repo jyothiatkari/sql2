@@ -1,0 +1,69 @@
+
+
+### 1. Grant DELETE permission on a table
+
+
+GRANT DELETE ON student_marks TO teacher1;
+
+
+### 2. Grant SELECT permission with GRANT OPTION
+
+
+GRANT SELECT ON student_marks TO admin1 WITH GRANT OPTION;
+
+
+### 3. Grant multiple permissions to a user
+
+
+GRANT SELECT, INSERT, UPDATE, DELETE ON student_marks TO staff1;
+
+
+
+### 4. Grant permission on all tables (database-level – MySQL)
+
+
+GRANT SELECT ON school_db.* TO student1;
+
+### 5. Grant permission to multiple users
+
+
+GRANT SELECT ON student_marks TO student1, student2;
+
+
+### 6. Revoke SELECT permission
+
+
+REVOKE SELECT ON student_marks FROM student1;
+
+
+
+### 7. Revoke multiple permissions
+
+
+REVOKE INSERT, UPDATE ON student_marks FROM staff1;
+
+### 8. Revoke ALL permissions
+
+
+REVOKE ALL ON student_marks FROM admin1;
+
+
+
+### 9. Revoke GRANT OPTION
+
+
+REVOKE GRANT OPTION ON student_marks FROM admin1;
+
+
+### 10. Create a new user
+
+
+CREATE USER user1 IDENTIFIED BY 'password';
+
+
+### 11. Drop a user
+
+
+DROP USER user1;
+
+
